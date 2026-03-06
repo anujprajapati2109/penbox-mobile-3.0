@@ -1,0 +1,27 @@
+# Android Studio
+.gradle/
+.idea/
+*.iml
+local.properties
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Build
+build/
+captures/
+.externalNativeBuild
+.cxx/
+
+# Gradle
+.gradle
+gradle-wrapper.jar
+
+# Sensitive
+keystore.properties
+*.jks
+*.keystore
